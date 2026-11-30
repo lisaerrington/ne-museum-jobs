@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T14:14:49+00:00",
- "job_count": 104,
+ "generated_at": "2026-11-30T16:54:38+00:00",
+ "job_count": 106,
  "sources": [
   {
    "id": "alnwickcastle",
@@ -8,7 +8,7 @@
    "url": "https://www.alnwickcastle.com/jobs",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -22,7 +22,7 @@
    "url": "https://www.artsjobs.org.uk/jobs/search?regions_in_england%5B%5D=4",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 14
@@ -33,7 +33,7 @@
    "url": "https://baltic.art/jobs-and-volunteering/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "error",
    "count": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://baltic.art/jobs-and-volunteering/",
@@ -45,7 +45,7 @@
    "url": "https://www.bamburghcastle.com/recruitment/",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "none",
    "count": 0,
    "found_raw": 0,
@@ -59,7 +59,7 @@
    "url": "https://www.jobtrain.co.uk/beamishmuseum",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
    "count": 6,
    "found_raw": 6
@@ -70,7 +70,7 @@
    "url": "https://culturejobs.org/job-region/england/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "error",
    "count": 0,
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -82,7 +82,7 @@
    "url": "https://www.durhamcathedral.co.uk/more/jobs",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -96,7 +96,7 @@
    "url": "https://www.english-heritage.org.uk/about/our-people/careers-with-us/job-search/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0
@@ -107,10 +107,10 @@
    "url": "https://www.jobs.ac.uk/search/?keywords=museum",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
-   "status": "empty",
-   "count": 0,
-   "found_raw": 0
+   "checked_at": "2026-11-30T16:54:38+00:00",
+   "status": "ok",
+   "count": 9,
+   "found_raw": 88
   },
   {
    "id": "kynren",
@@ -118,7 +118,7 @@
    "url": "https://kynren.com/careers/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "none",
    "count": 0,
    "found_raw": 0,
@@ -132,7 +132,7 @@
    "url": "https://www.museumdevelopmentnorth.org.uk/category/jobs/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
    "count": 14,
    "found_raw": 14
@@ -143,12 +143,12 @@
    "url": "https://www.nationalmuseums.org.uk/jobs/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
-   "count": 25,
-   "found_raw": 25,
-   "fingerprint": "46355a2fbdc2030b",
-   "changed_at": "2026-11-29",
+   "count": 23,
+   "found_raw": 23,
+   "fingerprint": "a278932bfd156d46",
+   "changed_at": "2026-11-30",
    "snippet": "Jobs Search here for jobs across the UK’s national and major regional museums, libraries and archives. For enquiries about any of the vacancies listed here please contact the relevant organisation directly. Click here for links to other museum sector jobs resources and vacancy listings Click here fo"
   },
   {
@@ -157,10 +157,10 @@
    "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/search",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
-   "count": 73,
-   "found_raw": 73
+   "count": 62,
+   "found_raw": 62
   },
   {
    "id": "northeastjobs",
@@ -168,10 +168,10 @@
    "url": "https://www.northeastjobs.org.uk/alljobs",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
    "count": 3,
-   "found_raw": 253
+   "found_raw": 241
   },
   {
    "id": "northeastmuseums",
@@ -179,7 +179,7 @@
    "url": "https://www.northeastmuseums.org.uk/about/jobs",
    "area": "Tyne & Wear",
    "note": "Most of their jobs are advertised via North East Jobs, which is also checked.",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -193,12 +193,12 @@
    "url": "https://jobsearch.northumberland.gov.uk/jobs",
    "area": "Northumberland",
    "note": "Durham County Council posts all its jobs on North East Jobs, which is already checked.",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "empty",
    "count": 0,
-   "found_raw": 1,
-   "fingerprint": "61a446d167817da5",
-   "changed_at": "2026-11-28",
+   "found_raw": 2,
+   "fingerprint": "77a83c94740fe695",
+   "changed_at": "2026-11-30",
    "snippet": "Jobs and careers with Northumberland County Council Search our vacancies (e.g. job title, skills) Anywhere Select country: All countries United Kingdom Location Save Contract Type Contract type Fixed Term Secondment Permanent Bank Flexible hours Agency Volunteer Consultancy Job Category All categori"
   },
   {
@@ -207,7 +207,7 @@
    "url": "https://jobs.royalnavymuseums.org.uk/jobs.aspx",
    "area": "Tees Valley",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 4,
@@ -221,7 +221,7 @@
    "url": "https://www.sevenstories.org.uk/support-us/current-vacancies",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "none",
    "count": 0,
    "found_raw": 0,
@@ -235,7 +235,7 @@
    "url": "https://www.sunderlandculture.org.uk/jobs-opportunities/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -249,7 +249,7 @@
    "url": "https://www.alnwickgarden.com/alnwick-garden-careers/",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "none",
    "count": 0,
    "found_raw": 0,
@@ -263,7 +263,7 @@
    "url": "https://aucklandproject.org/support-us/jobs/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -277,7 +277,7 @@
    "url": "https://thebowesmuseum.org.uk/jobs-and-volunteering/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -291,7 +291,7 @@
    "url": "https://thecommonroom.org.uk/work-with-us/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -305,7 +305,7 @@
    "url": "https://www.vindolanda.com/work-for-us",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2026-11-29T14:14:49+00:00",
+   "checked_at": "2026-11-30T16:54:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -354,21 +354,634 @@
  ],
  "jobs": [
   {
-   "title": "Estates Manager",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23081/",
+   "title": "Exhibitions Project Manager",
+   "url": "https://www.jobs.ac.uk/job/DTU082/exhibitions-project-manager",
+   "org": "University of Cambridge – Fitzwilliam Museum",
+   "location": "Cambridge",
+   "salary": "£34,630 to £40,704",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "c5561c885f32",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Directorship of the Museum of Archaeology and Anthropology and Professorship of Material Culture",
+   "url": "https://www.jobs.ac.uk/job/DTT164/directorship-of-the-museum-of-archaeology-and-anthropology-and-professorship-of-material-culture",
+   "org": "University of Cambridge – Department of Social Anthropology",
+   "location": "Cambridge",
+   "salary": "Competitive salary",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "1dbc183f66ba",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Events Manager (Maternity Cover)",
+   "url": "https://www.jobs.ac.uk/job/DTS659/events-manager-maternity-cover",
+   "org": "University of Oxford – Oxford University Museum of Natural History",
+   "location": "Oxford",
+   "salary": "£40,178 to £48,700",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "67cc82514d6b",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Collections Manager – Vertebrate Collections",
+   "url": "https://www.jobs.ac.uk/job/DTS656/collections-manager-vertebrate-collections",
+   "org": "University of Oxford – Oxford University Museum of Natural History",
+   "location": "Oxford",
+   "salary": "£40,178 to £48,700",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "3a8f442fd91a",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Senior Philanthropy Manager",
+   "url": "https://www.jobs.ac.uk/job/DTR433/senior-philanthropy-manager",
+   "org": "The British Museum – Major Gifts Team",
+   "location": "Bloomsbury, London, Hybrid",
+   "salary": "£51,623 to £56,972",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "57aefc6b7912",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "World Cultures Curator",
+   "url": "https://www.jobs.ac.uk/job/DTT936/world-cultures-curator",
+   "org": "The University of Edinburgh",
+   "location": "Edinburgh, Hybrid",
+   "salary": "£41,885 to £49,798",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "997f4cda30bd",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "RICheS Digital Research Resource Specialist",
+   "url": "https://www.jobs.ac.uk/job/DTQ452/riches-digital-research-resource-specialist",
+   "org": "The National Gallery – Scientific Department",
+   "location": "London",
+   "salary": "£42,955",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "8e69ead3702c",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Data Acquisition Manager",
+   "url": "https://www.jobs.ac.uk/job/DTS502/data-acquisition-manager",
+   "org": "University of Essex – UK Data Archive",
+   "location": "Colchester, Hybrid",
+   "salary": "£38,784 to £46,049",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "b964cbecbab1",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "PhD Studentship - Sentinels of the Sea: What can Marine Mammals tell us about Biodiversity Change in UK Waters?",
+   "url": "https://www.jobs.ac.uk/job/DTQ460/phd-studentship-sentinels-of-the-sea-what-can-marine-mammals-tell-us-about-biodiversity-change-in-uk-waters",
+   "org": "University of Exeter – Ecology and Conservation",
+   "location": "Exeter",
+   "salary": "Not Specified",
+   "closing": null,
+   "summary": "",
+   "wider": true,
+   "id": "850c61ff5b18",
+   "source_id": "jobsacuk",
+   "source": "jobs.ac.uk (university museums, galleries & archives)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Volunteering Officer",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23108/",
    "closing": null,
    "salary": "",
    "location": "Region-wide",
    "wider": true,
-   "id": "e11f2460f649",
+   "id": "0eaddcd1bfd7",
    "source_id": "nmdc",
    "source": "National Museum Directors' Council jobs",
    "org": "National Museum Directors' Council jobs",
    "area": "North East",
    "kind": "job",
-   "first_seen": "2026-11-29",
-   "found_at": "2026-11-29T14:14:49+00:00",
-   "last_seen": "2026-11-29"
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Formal Learning and Engagement Officer (term-time – 37weeks)",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23107/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "b11d2b31fcc7",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Senior Trusts and Foundations Manager",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23106/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "31b1e5bbbc80",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Research Manager",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23105/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "48514d45a959",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Assistant Visitor Experience Manager",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23104/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "3031af7c63cb",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Buildings & Maintenance Manager (Bodley’s Janitor)",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23103/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "a46a23ca7a0b",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Direct Communications Executive",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181430",
+   "org": "National Trust – Heelis",
+   "location": "Swindon",
+   "salary": "£40,576",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "a904dcc5c120",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "People Engagement Officer",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181467",
+   "org": "National Trust – Holy Jesus Hospital",
+   "location": "Newcastle",
+   "salary": "£30,966",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": false,
+   "id": "a6157853fc33",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "Tyne & Wear",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Project Co-ordinator",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181626",
+   "org": "National Trust – Heelis",
+   "location": "Swindon",
+   "salary": "£27,612",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "e5a3917cbda5",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Let Estate Building Tradesperson",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181686",
+   "org": "National Trust – Cotehele",
+   "location": "Saltash",
+   "salary": "£27,612",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "5f6501143e5d",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Welcome & Service Team Member x 3",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181690",
+   "org": "National Trust – Arlington Court",
+   "location": "Arlington, Barnstaple",
+   "salary": "£25,838",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "aefd0c8c669d",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Outdoors Holidays Operation Assistant",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181768",
+   "org": "National Trust – Wasdale Campsite",
+   "location": "Wasdale",
+   "salary": "£25,838",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "3299d32447c1",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Welcome Manager II",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181794",
+   "org": "National Trust – Saltram",
+   "location": "Plymouth",
+   "salary": "£27,612",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "a1a904a576da",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Business Services Co-ordinator (place based)",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181805",
+   "org": "National Trust – Surrey Hills",
+   "location": "Dorking",
+   "salary": "£29,367",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "34bfcc79c655",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30",
+   "also_on": [
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181879"
+    }
+   ]
+  },
+  {
+   "title": "Reward & Recognition Manager",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181843",
+   "org": "National Trust – Heelis",
+   "location": "Swindon",
+   "salary": "£70,000",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "e9b65d59b3b6",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Head of Research",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181876",
+   "org": "National Trust – Heelis",
+   "location": "Swindon",
+   "salary": "£74,724",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "394cff2192e7",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Communications & Fundraising Operations Co-ordinator",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181892",
+   "org": "National Trust – Heelis",
+   "location": "Swindon",
+   "salary": "£30,966",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "566d5c20a6af",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Project Manager I",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181926",
+   "org": "National Trust – Heelis",
+   "location": "Swindon",
+   "salary": "£36,621",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "02ca241e9c1b",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Community, Participation & Volunteering Co-ordinator",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181863",
+   "org": "National Trust – Dunster Castle",
+   "location": "Minehead",
+   "salary": "£27,612",
+   "closing": "2026-12-10",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "7dcbf35f7cde",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Collections Assistant",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181362",
+   "org": "National Trust – Chartwell",
+   "location": "Westerham",
+   "salary": "£25,838",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "8a648e3d7a93",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Holidays Operation Assistant",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181471",
+   "org": "National Trust – Polesden Lacey",
+   "location": "Dorking",
+   "salary": "£24,862",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "a6db7c742f81",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Campsite Assistant",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181549",
+   "org": "National Trust – Wasdale Campsite",
+   "location": "Wasdale",
+   "salary": "£25,838",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "52336865e84f",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Welcome & Service Assistant Manager",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181720",
+   "org": "National Trust – Tyntesfield",
+   "location": "Bristol",
+   "salary": "£27,612",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "df18491f4d57",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Senior Visitor Experience Officer",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181832",
+   "org": "National Trust – Gibside",
+   "location": "Newcastle upon Tyne",
+   "salary": "£28,997",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": false,
+   "id": "c98d34084967",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "Tyne & Wear",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Commercial Manager",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181853",
+   "org": "National Trust – Tyntesfield",
+   "location": "Bristol",
+   "salary": "£31,710",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "7a4e42f7ef51",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Holidays Assistant Manager",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181932",
+   "org": "National Trust – Wallington",
+   "location": "Morpeth",
+   "salary": "£27,612",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": false,
+   "id": "9d46014097c9",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "Northumberland",
+   "kind": "job",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T16:54:38+00:00",
+   "last_seen": "2026-11-30"
   },
   {
    "title": "CRM & Loyalty Manager",
@@ -385,24 +998,7 @@
    "kind": "job",
    "first_seen": "2026-11-28",
    "found_at": "2026-11-28T14:11:35+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Assistant Visitor Experience Manager",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23100/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "d0f7d78c15a8",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-28",
-   "found_at": "2026-11-28T14:11:35+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Shipkeeper",
@@ -419,24 +1015,7 @@
    "kind": "job",
    "first_seen": "2026-11-28",
    "found_at": "2026-11-28T14:11:35+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Assistant ve manager",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23100/",
-   "closing": "2026-12-04",
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "40f75be4847a",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-28",
-   "found_at": "2026-11-28T14:11:35+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Project Assistant: Collections Reimagined",
@@ -455,7 +1034,7 @@
    "kind": "job",
    "first_seen": "2026-11-26",
    "found_at": "2026-11-28T14:11:35+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Community Engagement Coordinator",
@@ -472,7 +1051,7 @@
    "kind": "job",
    "first_seen": "2026-11-26",
    "found_at": "2026-11-26T15:14:08+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Payroll and Benefits Coordinator (2 year fixed term contract)",
@@ -489,7 +1068,7 @@
    "kind": "job",
    "first_seen": "2026-11-26",
    "found_at": "2026-11-26T15:14:08+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Project Officer (Environmental & Heritage Assets)",
@@ -507,7 +1086,7 @@
    "kind": "job",
    "first_seen": "2026-11-26",
    "found_at": "2026-11-26T15:14:08+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Paid Creative Placement - Programme Assistant, Weardale Together CIC",
@@ -525,7 +1104,7 @@
    "kind": "job",
    "first_seen": "2026-11-25",
    "found_at": "2026-11-25T15:35:37+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Paid Creative Placement - Curatorial Support Beamish Museum",
@@ -543,24 +1122,7 @@
    "kind": "job",
    "first_seen": "2026-11-25",
    "found_at": "2026-11-25T15:35:37+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Senior Audience Researcher (6 Months Fixed Term Contract)",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23096/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "25a9f93bf15f",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-25",
-   "found_at": "2026-11-25T15:35:37+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Assistant Collection Manager: Care & Access",
@@ -577,16 +1139,16 @@
    "kind": "job",
    "first_seen": "2026-11-25",
    "found_at": "2026-11-25T15:35:37+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
-   "title": "Talent Acquisition Officer",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23093/",
+   "title": "Senior Audience Researcher (6 Months Fixed Term Contract)",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23096/",
    "closing": null,
    "salary": "",
    "location": "Region-wide",
    "wider": true,
-   "id": "5786144d2969",
+   "id": "25a9f93bf15f",
    "source_id": "nmdc",
    "source": "National Museum Directors' Council jobs",
    "org": "National Museum Directors' Council jobs",
@@ -594,7 +1156,7 @@
    "kind": "job",
    "first_seen": "2026-11-25",
    "found_at": "2026-11-25T15:35:37+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Collections Care Assistant (12-month FTC)",
@@ -611,7 +1173,24 @@
    "kind": "job",
    "first_seen": "2026-11-25",
    "found_at": "2026-11-25T15:35:37+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Talent Acquisition Officer",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23093/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "5786144d2969",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-25",
+   "found_at": "2026-11-25T15:35:37+00:00",
+   "last_seen": "2026-11-30"
   },
   {
    "title": "senior audience researcher",
@@ -628,7 +1207,7 @@
    "kind": "job",
    "first_seen": "2026-11-25",
    "found_at": "2026-11-25T15:35:37+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Governance and Executive Assistant to the COO",
@@ -644,7 +1223,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Library Manager",
@@ -663,7 +1242,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Curator-Manager",
@@ -682,7 +1261,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Project Officer: Collections Reimagined",
@@ -701,7 +1280,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Costume Project Officer",
@@ -720,7 +1299,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Various Roles",
@@ -739,7 +1318,7 @@
    "kind": "freelance",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Heritage Manager",
@@ -758,24 +1337,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Conservator",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23091/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "f9622a89e6ae",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-24",
-   "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Digitisation Curator (Herbarium)",
@@ -792,7 +1354,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Archivist Conservation Curatorial",
@@ -809,7 +1371,24 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Conservator",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23091/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "f9622a89e6ae",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-24",
+   "found_at": "2026-11-24T15:52:43+00:00",
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Administrative Assistant",
@@ -827,7 +1406,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "also_on": [
     {
      "source": "North East Museums (Laing, Discovery, Great North Museum, Woodhorn…)",
@@ -851,7 +1430,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Paid Creative Placement - Collections Project Assistant",
@@ -869,7 +1448,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Preventive Conservation Intern",
@@ -886,7 +1465,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Service Delivery Manager",
@@ -903,24 +1482,63 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
-   "title": "Exhibitions Project Manager",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23086/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
+   "title": "Ranger",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181550",
+   "org": "National Trust – Heddon Valley",
+   "location": "Barnstaple",
+   "salary": "£27,612",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
    "wider": true,
-   "id": "19621f3ea028",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
+   "id": "742d724b5c7b",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
    "area": "North East",
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30",
+   "also_on": [
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181907"
+    },
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181911"
+    },
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181538"
+    }
+   ]
+  },
+  {
+   "title": "Project Officer",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181711",
+   "org": "National Trust – Heelis",
+   "location": "Swindon",
+   "salary": "£30,966",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "70804f5701a0",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-23",
+   "found_at": "2026-11-23T15:57:36+00:00",
+   "last_seen": "2026-11-30",
+   "also_on": [
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181822"
+    }
+   ]
   },
   {
    "title": "Visitor Operations Manager",
@@ -938,7 +1556,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Communications & Marketing Officer",
@@ -956,7 +1574,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Programme Manager",
@@ -974,7 +1592,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Lettings Officer",
@@ -992,25 +1610,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Ranger",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181538",
-   "org": "National Trust – Northumberland Coast",
-   "location": "Low Newton-by-the-Sea",
-   "salary": "£27,612",
-   "closing": "2026-12-06",
-   "posted": "2026-11-23",
-   "wider": false,
-   "id": "742d724b5c7b",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "Northumberland",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Harbour Master",
@@ -1028,7 +1628,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Food & Beverage Team Member x 6",
@@ -1046,7 +1646,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "General Manager",
@@ -1064,7 +1664,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Senior Ranger x 2",
@@ -1082,7 +1682,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Experience Development Delivery Partner",
@@ -1100,7 +1700,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Food & Beverage Manager",
@@ -1118,7 +1718,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Senior Project & Programme Co-ordinator",
@@ -1136,151 +1736,7 @@
    "kind": "job",
    "first_seen": "2026-11-23",
    "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Regional Technical Delivery Officer",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181372",
-   "org": "National Trust – Heelis",
-   "location": "Swindon",
-   "salary": "£30,966",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "599348b62159",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Retail Team Member x 2",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181517",
-   "org": "National Trust – Knole House",
-   "location": "Sevenoaks",
-   "salary": "£24,862",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "4ed9284e6141",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Food & Beverage Team Leader",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181580",
-   "org": "National Trust – South Peak",
-   "location": "Ashbourne",
-   "salary": "£25,838",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "c758525d273f",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Project Manager II",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181608",
-   "org": "National Trust – Hardwick Consultancy Hub",
-   "location": "Chesterfield",
-   "salary": "£45,084",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "e3fb7e4866aa",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Commercial Event Manager",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181622",
-   "org": "National Trust – Bath Assembly Rooms",
-   "location": "Bath",
-   "salary": "£34,437",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "919d7c0fe8e5",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Assistant Land Use & Nature Delivery Partner",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181644",
-   "org": "National Trust – Mid and SE Wales",
-   "location": "Brecon",
-   "salary": "£30,966",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "01bc7ba88aec",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Project Officer",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181701",
-   "org": "National Trust – Manchester Hub",
-   "location": "Manchester",
-   "salary": "£30,966",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "70804f5701a0",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Specialist Delivery Manager",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181714",
-   "org": "National Trust – Tredegar House",
-   "location": "Newport",
-   "salary": "£54,639",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "ed514f06d65d",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-23",
-   "found_at": "2026-11-23T15:57:36+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Packaging & Delivery Service Senior Assistant",
@@ -1297,41 +1753,7 @@
    "kind": "job",
    "first_seen": "2026-11-22",
    "found_at": "2026-11-22T13:20:31+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Archive Cataloguer (17-month FTC)",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23080/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "aeba0c0b3308",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-21",
-   "found_at": "2026-11-21T13:27:55+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Archivist",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23080/",
-   "closing": null,
-   "salary": "£28682 per annum + 17-month fi",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "2bbae42b5f3f",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-21",
-   "found_at": "2026-11-21T13:27:55+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Archives Assistant",
@@ -1349,24 +1771,7 @@
    "kind": "job",
    "first_seen": "2026-11-21",
    "found_at": "2026-11-21T13:27:55+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Events Manager (Maternity Cover)",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23076/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "0f805f990459",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-20",
-   "found_at": "2026-11-20T13:59:58+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Collections Manager – Vertebrate Collections",
@@ -1383,24 +1788,7 @@
    "kind": "job",
    "first_seen": "2026-11-20",
    "found_at": "2026-11-20T13:59:58+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Directorship of the Museum of Archaeology and Anthropology and Professorship of Material Culture",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23078/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "4e6423c6b8cd",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-20",
-   "found_at": "2026-11-20T13:59:58+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Paid Creative Placement-Communications Assistant",
@@ -1418,7 +1806,7 @@
    "kind": "job",
    "first_seen": "2026-11-19",
    "found_at": "2026-11-19T14:25:58+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Paid Creative Placement - TIN Arts Programme Assistant",
@@ -1436,7 +1824,7 @@
    "kind": "job",
    "first_seen": "2026-11-19",
    "found_at": "2026-11-19T14:25:58+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "National Gallery Trustees",
@@ -1455,7 +1843,7 @@
    "kind": "job",
    "first_seen": "2026-11-19",
    "found_at": "2026-11-19T14:25:58+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Freelance Community Consultant",
@@ -1474,7 +1862,7 @@
    "kind": "freelance",
    "first_seen": "2026-11-19",
    "found_at": "2026-11-19T14:25:58+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Senior Operational Lead (Galleries)",
@@ -1493,7 +1881,7 @@
    "kind": "job",
    "first_seen": "2026-11-16",
    "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Collections and Communications Assistant",
@@ -1512,7 +1900,25 @@
    "kind": "job",
    "first_seen": "2026-11-16",
    "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Senior Building Surveyor - Architect",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181670",
+   "org": "National Trust – Attingham Park",
+   "location": "Shrewsbury",
+   "salary": "£47,496",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "be59452cbaf8",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-11-16",
+   "found_at": "2026-11-16T13:38:27+00:00",
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Volunteer Experience Co-ordinator",
@@ -1530,299 +1936,7 @@
    "kind": "volunteer",
    "first_seen": "2026-11-16",
    "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29",
-   "also_on": [
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181145"
-    }
-   ]
-  },
-  {
-   "title": "Digital Product Manager",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/177849",
-   "org": "National Trust – Heelis",
-   "location": "Swindon",
-   "salary": "£49,452",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "113e63119ba3",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Collections & House Officer",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/180815",
-   "org": "National Trust – Killerton",
-   "location": "Exeter",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "095b3b02d331",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Chef",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181109",
-   "org": "National Trust – Bedfordshire Prop",
-   "location": "Dunstable",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "5bf6515e1a42",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29",
-   "also_on": [
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181282"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181343"
-    }
-   ]
-  },
-  {
-   "title": "Finance Business Partner",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181201",
-   "org": "National Trust – Heelis",
-   "location": "Swindon",
-   "salary": "£54,639",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "8c3eaecb6299",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-18T13:57:36+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Early Careers & Youth Engagement Specialist",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181300",
-   "org": "National Trust – Heelis",
-   "location": "Swindon",
-   "salary": "£43,000",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "1fc4d2916661",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Nature Engagement Officer",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181307",
-   "org": "National Trust – Killerton",
-   "location": "Exeter",
-   "salary": "£30,966",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "2e8e74806020",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Lock Keeper",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181348",
-   "org": "National Trust – Wey & Godalming Nav",
-   "location": "Guildford",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "1f710d7e6a67",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "External Affairs Officer",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181357",
-   "org": "National Trust – Rowallane House - RO",
-   "location": "Ballynahinch",
-   "salary": "£30,966",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "02697a13b5b1",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "General Cleaner",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181366",
-   "org": "National Trust – Quarry Bank Mill",
-   "location": "Wilmslow",
-   "salary": "£24,862",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "1a78bc5d35da",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29",
-   "also_on": [
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181456"
-    }
-   ]
-  },
-  {
-   "title": "Retail Assistant Manager",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181411",
-   "org": "National Trust – Nostell Priory",
-   "location": "Wakefield",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "8ad3e3eaa3b7",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Head Gardener",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181414",
-   "org": "National Trust – Dudmaston",
-   "location": "Bridgnorth",
-   "salary": "£30,966",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "31e31718d168",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Senior Building Surveyor - Architect",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181417",
-   "org": "National Trust – Goddards - RO",
-   "location": "York",
-   "salary": "£47,496",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "be59452cbaf8",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Ranger - Lengthsperson",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181476",
-   "org": "National Trust – Wey & Godalming Nav",
-   "location": "Guildford",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "0c63fbdb5cee",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Food and Beverage Team Leader",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181500",
-   "org": "National Trust – Sheffield Park",
-   "location": "Uckfield",
-   "salary": "£25,838",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "114d32cc0fc7",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Community Engagement Co-ordinator",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181506",
-   "org": "National Trust – BHM Conurbation",
-   "location": "Birmingham",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "8bbae5643fea",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-11-16",
-   "found_at": "2026-11-16T13:38:27+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Natural History Museum Commercial Trustee",
@@ -1841,7 +1955,7 @@
    "kind": "trustee",
    "first_seen": "2026-11-11",
    "found_at": "2026-11-12T13:46:05+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Administration Assistant",
@@ -1858,7 +1972,7 @@
    "kind": "job",
    "first_seen": "2026-11-07",
    "found_at": "2026-11-07T11:43:32+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Finance Trustee",
@@ -1877,43 +1991,35 @@
    "kind": "trustee",
    "first_seen": "2026-11-05",
    "found_at": "2026-11-06T12:57:01+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Commercial Team Leader",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181634",
-   "org": "National Trust – Gibside",
-   "location": "Newcastle upon Tyne",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181683",
+   "org": "National Trust – Castle Drogo",
+   "location": "Exeter",
    "salary": "£25,838",
    "closing": "2026-12-06",
-   "posted": "2026-11-23",
-   "wider": false,
-   "id": "35313bd26576",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "Tyne & Wear",
-   "kind": "job",
-   "first_seen": "2026-10-18",
-   "found_at": "2026-10-19T05:41:48+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Welcome Manager",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181306",
-   "org": "National Trust – Wentworth Castle Gardens",
-   "location": "Barnsley",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
+   "posted": "2026-11-30",
    "wider": true,
-   "id": "496bc6cf8f55",
+   "id": "35313bd26576",
    "source_id": "nationaltrust",
    "source": "National Trust (North East properties)",
    "area": "North East",
    "kind": "job",
    "first_seen": "2026-10-18",
    "found_at": "2026-10-19T05:41:48+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30",
+   "also_on": [
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181834"
+    },
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181634"
+    }
+   ]
   },
   {
    "title": "Rural Surveyor",
@@ -1931,7 +2037,7 @@
    "kind": "job",
    "first_seen": "2026-10-12",
    "found_at": "2026-10-12T05:32:16+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Click here for links to other museum sector jobs resources and vacancy listings",
@@ -1948,7 +2054,7 @@
    "kind": "job",
    "first_seen": "2026-10-06",
    "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Museum Redevelopment Champions",
@@ -1964,7 +2070,7 @@
    "kind": "job",
    "first_seen": "2026-10-06",
    "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Catering Assistant",
@@ -1980,16 +2086,16 @@
    "kind": "job",
    "first_seen": "2026-10-04",
    "found_at": "2026-10-04T08:40:00+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Cook",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181461",
-   "org": "National Trust – Morden Hall Park",
-   "location": "London",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181872",
+   "org": "National Trust – Hughenden Manor",
+   "location": "High Wycombe",
    "salary": "£25,838",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
+   "closing": "2026-12-13",
+   "posted": "2026-11-30",
    "wider": true,
    "id": "a1c779aec128",
    "source_id": "nationaltrust",
@@ -1998,13 +2104,73 @@
    "kind": "job",
    "first_seen": "2026-09-27",
    "found_at": "2026-10-04T08:40:00+00:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "also_on": [
     {
      "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181482"
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181893"
     }
    ]
+  },
+  {
+   "title": "Visitor Experience Officer",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181798",
+   "org": "National Trust – Chartwell",
+   "location": "Westerham",
+   "salary": "£27,612",
+   "closing": "2026-12-20",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "9e7baecee3c9",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-09-11",
+   "found_at": "2026-11-09T13:53:42+00:00",
+   "last_seen": "2026-11-30",
+   "also_on": [
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181809"
+    }
+   ]
+  },
+  {
+   "title": "Garden Supervisor",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181837",
+   "org": "National Trust – Ham House",
+   "location": "Richmond-upon-Thames",
+   "salary": "£1",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "6443cbd9c243",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-09-11",
+   "found_at": "2026-11-09T13:53:42+00:00",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "title": "Business Services Co-ordinator",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181856",
+   "org": "National Trust – Seaton Delaval Hall",
+   "location": "Whitley Bay",
+   "salary": "£27,612",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": false,
+   "id": "164a8fde37cb",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "Northumberland",
+   "kind": "job",
+   "first_seen": "2026-09-11",
+   "found_at": "2026-11-09T13:53:42+00:00",
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Facilities Manager",
@@ -2022,79 +2188,7 @@
    "kind": "job",
    "first_seen": "2026-09-11",
    "found_at": "2026-11-09T13:53:42+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Garden Supervisor",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181526",
-   "org": "National Trust – Dyrham Park",
-   "location": "Bath",
-   "salary": "£30,966",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "6443cbd9c243",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-09-11",
-   "found_at": "2026-11-09T13:53:42+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Visitor Experience Officer",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/180993",
-   "org": "National Trust – Sissinghurst",
-   "location": "Cranbrook",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "9e7baecee3c9",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-09-11",
-   "found_at": "2026-11-09T13:53:42+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Business Services Co-ordinator",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181342",
-   "org": "National Trust – Saltram",
-   "location": "Plymouth",
-   "salary": "£27,612",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "164a8fde37cb",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-09-11",
-   "found_at": "2026-11-09T13:53:42+00:00",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "title": "Property Curator",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181321",
-   "org": "National Trust – Heelis",
-   "location": "Swindon",
-   "salary": "£40,651",
-   "closing": "2026-11-29",
-   "posted": "2026-09-11",
-   "wider": true,
-   "id": "e9c41b11423d",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-09-11",
-   "found_at": "2026-11-09T13:53:42+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Saddleworth Museum",
@@ -2113,16 +2207,16 @@
    "kind": "job",
    "first_seen": "2026-07-03",
    "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Food & Beverage Team Member",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/180634",
-   "org": "National Trust – Shugborough Estate",
-   "location": "Stafford",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/180536",
+   "org": "National Trust – Petworth",
+   "location": "Petworth",
    "salary": "£24,862",
    "closing": "2026-12-06",
-   "posted": "2026-11-23",
+   "posted": "2026-11-30",
    "wider": true,
    "id": "b0a36ab7e6c4",
    "source_id": "nationaltrust",
@@ -2131,25 +2225,39 @@
    "kind": "job",
    "first_seen": "2026-04-10",
    "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "also_on": [
     {
      "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181682"
+    },
+    {
+     "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/180634"
+    },
+    {
+     "source": "National Trust (North East properties)",
      "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181535"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181541"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181329"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181443"
     }
    ]
+  },
+  {
+   "title": "Holidays Cottage Cleaner",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181874",
+   "org": "National Trust – South Cornwall",
+   "location": "Bodmin",
+   "salary": "£24,862",
+   "closing": "2026-12-06",
+   "posted": "2026-11-30",
+   "wider": true,
+   "id": "b382965437a0",
+   "source_id": "nationaltrust",
+   "source": "National Trust (North East properties)",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-04-10",
+   "found_at": "2026-10-06T05:29:21+00:00",
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Gardener",
@@ -2167,25 +2275,21 @@
    "kind": "job",
    "first_seen": "2026-04-10",
    "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "also_on": [
     {
      "source": "National Trust (North East properties)",
      "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181563"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181325"
     }
    ]
   },
   {
    "title": "Welcome & Service Team Member",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181557",
-   "org": "National Trust – Lacock Abbey & House",
-   "location": "Chippenham",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181588",
+   "org": "National Trust – Coniston",
+   "location": "Coniston",
    "salary": "£25,838",
-   "closing": "2026-11-29",
+   "closing": "2026-12-06",
    "posted": "2026-11-23",
    "wider": true,
    "id": "3ca9e18b21e7",
@@ -2195,87 +2299,17 @@
    "kind": "job",
    "first_seen": "2026-04-10",
    "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2026-11-29",
-   "also_on": [
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181588"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181663"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181327"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181335"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181385"
-    }
-   ]
-  },
-  {
-   "title": "Holidays Cottage Cleaner",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181373",
-   "org": "National Trust – Lytes Cary",
-   "location": "Somerton",
-   "salary": "£24,862",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "b382965437a0",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-04-10",
-   "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2026-11-29",
-   "also_on": [
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181403"
-    }
-   ]
-  },
-  {
-   "title": "Holiday Cottage Cleaner",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181446",
-   "org": "National Trust – Gower",
-   "location": "Swansea",
-   "salary": "£24,862",
-   "closing": "2026-11-29",
-   "posted": "2026-11-16",
-   "wider": true,
-   "id": "c86809308321",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-04-10",
-   "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2026-11-29",
-   "also_on": [
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181487"
-    }
-   ]
+   "last_seen": "2026-11-30"
   },
   {
    "title": "Senior Ranger",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181442",
-   "org": "National Trust – Cherryburn",
-   "location": "Stocksfield",
-   "salary": "£30,966",
+   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181450",
+   "org": "National Trust – NI North Coast",
+   "location": "Bushmills",
+   "salary": "£32,000",
    "closing": "2026-12-06",
-   "posted": "2026-11-23",
-   "wider": false,
+   "posted": "2026-11-30",
+   "wider": true,
    "id": "bf50eaf7e651",
    "source_id": "nationaltrust",
    "source": "National Trust (North East properties)",
@@ -2283,39 +2317,17 @@
    "kind": "job",
    "first_seen": "2026-02-11",
    "found_at": "2026-11-02T06:11:13+00:00",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "also_on": [
     {
      "source": "National Trust (North East properties)",
+     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181442"
+    },
+    {
+     "source": "National Trust (North East properties)",
      "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181637"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181331"
-    },
-    {
-     "source": "National Trust (North East properties)",
-     "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181365"
     }
    ]
-  },
-  {
-   "title": "Retail Team Member",
-   "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/vacancy-detail/181612",
-   "org": "National Trust – Hill Top",
-   "location": "Ambleside",
-   "salary": "£24,862",
-   "closing": "2026-11-29",
-   "posted": "2026-11-23",
-   "wider": true,
-   "id": "3aa7d444adbb",
-   "source_id": "nationaltrust",
-   "source": "National Trust (North East properties)",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-02-11",
-   "found_at": "2026-11-02T13:17:37+00:00",
-   "last_seen": "2026-11-29"
   }
  ]
 }
