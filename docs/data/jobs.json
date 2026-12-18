@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T11:17:49+00:00",
- "job_count": 80,
+ "generated_at": "2026-12-18T17:42:38+00:00",
+ "job_count": 81,
  "sources": [
   {
    "id": "alnwickcastle",
@@ -8,7 +8,7 @@
    "url": "https://www.alnwickcastle.com/jobs",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 18,
    "found_raw": 18,
@@ -22,7 +22,7 @@
    "url": "https://www.artsjobs.org.uk/jobs/search?regions_in_england%5B%5D=4",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 4,
    "found_raw": 14
@@ -33,7 +33,7 @@
    "url": "https://baltic.art/jobs-and-volunteering/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "error",
    "count": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://baltic.art/jobs-and-volunteering/",
@@ -45,7 +45,7 @@
    "url": "https://www.bamburghcastle.com/recruitment/",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "none",
    "count": 0,
    "found_raw": 0,
@@ -59,7 +59,7 @@
    "url": "https://www.jobtrain.co.uk/beamishmuseum",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 2,
    "found_raw": 2
@@ -70,7 +70,7 @@
    "url": "https://culturejobs.org/job-region/england/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "error",
    "count": 0,
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -82,7 +82,7 @@
    "url": "https://www.durhamcathedral.co.uk/more/jobs",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -96,7 +96,7 @@
    "url": "https://www.english-heritage.org.uk/about/our-people/careers-with-us/job-search/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0
@@ -107,10 +107,11 @@
    "url": "https://www.jobs.ac.uk/search/?keywords=museum",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
-   "status": "ok",
-   "count": 13,
-   "found_raw": 100
+   "checked_at": "2026-12-18T17:42:38+00:00",
+   "status": "error",
+   "count": 0,
+   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.jobs.ac.uk/search/?keywords=museum&sortOrder=1&pageSize=25&startIndex=1",
+   "changed_at": null
   },
   {
    "id": "kynren",
@@ -118,7 +119,7 @@
    "url": "https://kynren.com/careers/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -132,7 +133,7 @@
    "url": "https://www.museumdevelopmentnorth.org.uk/category/jobs/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 11,
    "found_raw": 11
@@ -143,11 +144,11 @@
    "url": "https://www.nationalmuseums.org.uk/jobs/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
-   "count": 22,
-   "found_raw": 22,
-   "fingerprint": "783bb4b091623d53",
+   "count": 23,
+   "found_raw": 23,
+   "fingerprint": "2e5ba6bcbca7bef6",
    "changed_at": "2026-12-18",
    "snippet": "Jobs Search here for jobs across the UK’s national and major regional museums, libraries and archives. For enquiries about any of the vacancies listed here please contact the relevant organisation directly. Click here for links to other museum sector jobs resources and vacancy listings Click here fo"
   },
@@ -157,7 +158,7 @@
    "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/search",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1
@@ -168,10 +169,10 @@
    "url": "https://www.northeastjobs.org.uk/alljobs",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 3,
-   "found_raw": 300
+   "found_raw": 318
   },
   {
    "id": "northeastmuseums",
@@ -179,7 +180,7 @@
    "url": "https://www.northeastmuseums.org.uk/about/jobs",
    "area": "Tyne & Wear",
    "note": "Most of their jobs are advertised via North East Jobs, which is also checked.",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -193,11 +194,11 @@
    "url": "https://jobsearch.northumberland.gov.uk/jobs",
    "area": "Northumberland",
    "note": "Durham County Council posts all its jobs on North East Jobs, which is already checked.",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "empty",
    "count": 0,
-   "found_raw": 5,
-   "fingerprint": "797a4baf2965c32e",
+   "found_raw": 6,
+   "fingerprint": "017a0b649daa5659",
    "changed_at": "2026-12-18",
    "snippet": "Jobs and careers with Northumberland County Council Search our vacancies (e.g. job title, skills) Anywhere Select country: All countries United Kingdom Location Save Contract Type Contract type Fixed Term Secondment Permanent Bank Flexible hours Agency Volunteer Consultancy Job Category All categori"
   },
@@ -207,7 +208,7 @@
    "url": "https://jobs.royalnavymuseums.org.uk/jobs.aspx",
    "area": "Tees Valley",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 3,
@@ -221,7 +222,7 @@
    "url": "https://www.sevenstories.org.uk/support-us/current-vacancies",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -235,7 +236,7 @@
    "url": "https://www.sunderlandculture.org.uk/jobs-opportunities/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 2,
    "found_raw": 2,
@@ -249,7 +250,7 @@
    "url": "https://www.alnwickgarden.com/alnwick-garden-careers/",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -263,7 +264,7 @@
    "url": "https://aucklandproject.org/support-us/jobs/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -277,7 +278,7 @@
    "url": "https://thebowesmuseum.org.uk/jobs-and-volunteering/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -291,7 +292,7 @@
    "url": "https://thecommonroom.org.uk/work-with-us/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -305,7 +306,7 @@
    "url": "https://www.vindolanda.com/work-for-us",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2026-12-18T11:17:49+00:00",
+   "checked_at": "2026-12-18T17:42:38+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -642,6 +643,57 @@
    "last_seen": "2026-12-18"
   },
   {
+   "title": "Editorial Assistant",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23150/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "7086a7f74316",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-12-18",
+   "found_at": "2026-12-18T17:42:38+00:00",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "title": "Museum Technician",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23149/",
+   "closing": null,
+   "salary": "",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "cd6046ff90bd",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-12-18",
+   "found_at": "2026-12-18T17:42:38+00:00",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "title": "Technician",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23149/",
+   "closing": null,
+   "salary": "£31,317",
+   "location": "Region-wide",
+   "wider": true,
+   "id": "6c027406285a",
+   "source_id": "nmdc",
+   "source": "National Museum Directors' Council jobs",
+   "org": "National Museum Directors' Council jobs",
+   "area": "North East",
+   "kind": "job",
+   "first_seen": "2026-12-18",
+   "found_at": "2026-12-18T17:42:38+00:00",
+   "last_seen": "2026-12-18"
+  },
+  {
    "title": "Curatorial Assistant of Global Numismatics",
    "url": "https://www.nationalmuseums.org.uk/jobs/job/23148/",
    "closing": null,
@@ -649,23 +701,6 @@
    "location": "Region-wide",
    "wider": true,
    "id": "bc4f00b2c138",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-12-18",
-   "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "title": "Head of International Council & Patrons",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23125/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "1607b8bc8c52",
    "source_id": "nmdc",
    "source": "National Museum Directors' Council jobs",
    "org": "National Museum Directors' Council jobs",
@@ -709,7 +744,8 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T11:40:41+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Lecturer in Museum Studies",
@@ -727,7 +763,8 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T11:40:41+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Head of Visual Resources",
@@ -832,23 +869,6 @@
    "last_seen": "2026-12-18"
   },
   {
-   "title": "Patrons Manager",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23146/",
-   "closing": null,
-   "salary": "",
-   "location": "Region-wide",
-   "wider": true,
-   "id": "cc8ec8c31c10",
-   "source_id": "nmdc",
-   "source": "National Museum Directors' Council jobs",
-   "org": "National Museum Directors' Council jobs",
-   "area": "North East",
-   "kind": "job",
-   "first_seen": "2026-12-17",
-   "found_at": "2026-12-17T17:55:15+00:00",
-   "last_seen": "2026-12-18"
-  },
-  {
    "title": "Senior Development Executive - Ashmolean Museum",
    "url": "https://www.jobs.ac.uk/job/DTZ116/senior-development-executive-ashmolean-museum",
    "org": "University of Oxford – Development and Alumni Engagement",
@@ -864,7 +884,8 @@
    "kind": "job",
    "first_seen": "2026-12-16",
    "found_at": "2026-12-16T01:10:03+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Bird Keeper",
@@ -883,13 +904,13 @@
    "last_seen": "2026-12-18"
   },
   {
-   "title": "Research Administrator Dec26",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23140/",
+   "title": "Chef / Cook",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23139/",
    "closing": null,
    "salary": "",
    "location": "Region-wide",
    "wider": true,
-   "id": "14a61382ca1d",
+   "id": "60b5162d924f",
    "source_id": "nmdc",
    "source": "National Museum Directors' Council jobs",
    "org": "National Museum Directors' Council jobs",
@@ -900,13 +921,13 @@
    "last_seen": "2026-12-18"
   },
   {
-   "title": "Chef / Cook",
-   "url": "https://www.nationalmuseums.org.uk/jobs/job/23139/",
+   "title": "Research Administrator Dec26",
+   "url": "https://www.nationalmuseums.org.uk/jobs/job/23140/",
    "closing": null,
    "salary": "",
    "location": "Region-wide",
    "wider": true,
-   "id": "60b5162d924f",
+   "id": "14a61382ca1d",
    "source_id": "nmdc",
    "source": "National Museum Directors' Council jobs",
    "org": "National Museum Directors' Council jobs",
@@ -951,7 +972,8 @@
    "kind": "job",
    "first_seen": "2026-12-14",
    "found_at": "2026-12-14T22:37:19+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Project Curator",
@@ -1127,7 +1149,8 @@
    "kind": "job",
    "first_seen": "2026-12-10",
    "found_at": "2026-12-10T20:52:48+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Marketing Manager",
@@ -1287,7 +1310,8 @@
    "kind": "job",
    "first_seen": "2026-12-08",
    "found_at": "2026-12-08T16:42:22+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Archive Assistant (Hong Kong Collections)",
@@ -1305,7 +1329,8 @@
    "kind": "job",
    "first_seen": "2026-12-08",
    "found_at": "2026-12-08T16:42:22+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "IT Engineer",
@@ -1375,7 +1400,8 @@
    "kind": "job",
    "first_seen": "2026-12-07",
    "found_at": "2026-12-07T16:58:54+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Engagement Manager (Fixed-Term Contract)",
@@ -1393,7 +1419,8 @@
    "kind": "job",
    "first_seen": "2026-12-07",
    "found_at": "2026-12-07T16:58:54+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Imperial War Museum Trustees",
@@ -1479,7 +1506,8 @@
    "kind": "job",
    "first_seen": "2026-12-04",
    "found_at": "2026-12-04T20:49:25+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Project Digital Archivist, Library",
@@ -1497,7 +1525,8 @@
    "kind": "job",
    "first_seen": "2026-12-04",
    "found_at": "2026-12-04T05:56:42+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Learning and Family Activities Volunteers",
@@ -1551,7 +1580,8 @@
    "kind": "job",
    "first_seen": "2026-12-01",
    "found_at": "2026-12-01T23:51:58+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Head of Finance, Governance and Resources",
@@ -1591,7 +1621,8 @@
    "kind": "job",
    "first_seen": "2026-11-30",
    "found_at": "2026-11-30T16:54:38+00:00",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "stale": true
   },
   {
    "title": "Head of Finance, Governance & Resources",
