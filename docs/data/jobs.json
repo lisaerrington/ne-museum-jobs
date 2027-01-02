@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:39:12+00:00",
+ "generated_at": "2027-01-02T12:13:36+00:00",
  "job_count": 88,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "url": "https://www.alnwickcastle.com/jobs",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 18,
    "found_raw": 18,
@@ -22,7 +22,7 @@
    "url": "https://www.artsjobs.org.uk/jobs/search?regions_in_england%5B%5D=4",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 4,
    "found_raw": 13
@@ -33,7 +33,7 @@
    "url": "https://baltic.art/jobs-and-volunteering/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "error",
    "count": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://baltic.art/jobs-and-volunteering/",
@@ -45,7 +45,7 @@
    "url": "https://www.bamburghcastle.com/recruitment/",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "none",
    "count": 0,
    "found_raw": 0,
@@ -59,7 +59,7 @@
    "url": "https://www.jobtrain.co.uk/beamishmuseum",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1
@@ -70,7 +70,7 @@
    "url": "https://culturejobs.org/job-region/england/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "error",
    "count": 0,
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -82,7 +82,7 @@
    "url": "https://www.durhamcathedral.co.uk/more/jobs",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -96,7 +96,7 @@
    "url": "https://www.english-heritage.org.uk/about/our-people/careers-with-us/job-search/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0
@@ -107,7 +107,7 @@
    "url": "https://www.jobs.ac.uk/search/?keywords=museum",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 18,
    "found_raw": 103
@@ -118,7 +118,7 @@
    "url": "https://kynren.com/careers/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -132,7 +132,7 @@
    "url": "https://www.museumdevelopmentnorth.org.uk/category/jobs/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 11,
    "found_raw": 11
@@ -143,7 +143,7 @@
    "url": "https://www.nationalmuseums.org.uk/jobs/",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 22,
    "found_raw": 22,
@@ -157,7 +157,7 @@
    "url": "https://careers.nationaltrust.org.uk/OA_HTML/a/#/search",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "error",
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.nationaltrust.org.uk', port=443): Max retries exceeded with url: /OA_HTML/applaud/api/search-items?searchText=&pageNum=1&pageSize=300 (Caused by ConnectTimeoutError(<",
@@ -169,10 +169,10 @@
    "url": "https://www.northeastjobs.org.uk/alljobs",
    "area": "Region-wide",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 1,
-   "found_raw": 304
+   "found_raw": 300
   },
   {
    "id": "northeastmuseums",
@@ -180,7 +180,7 @@
    "url": "https://www.northeastmuseums.org.uk/about/jobs",
    "area": "Tyne & Wear",
    "note": "Most of their jobs are advertised via North East Jobs, which is also checked.",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -194,7 +194,7 @@
    "url": "https://jobsearch.northumberland.gov.uk/jobs",
    "area": "Northumberland",
    "note": "Durham County Council posts all its jobs on North East Jobs, which is already checked.",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 7,
@@ -208,7 +208,7 @@
    "url": "https://jobs.royalnavymuseums.org.uk/jobs.aspx",
    "area": "Tees Valley",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 2,
@@ -222,7 +222,7 @@
    "url": "https://www.sevenstories.org.uk/support-us/current-vacancies",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 1,
    "found_raw": 1,
@@ -236,7 +236,7 @@
    "url": "https://www.sunderlandculture.org.uk/jobs-opportunities/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 2,
    "found_raw": 2,
@@ -250,7 +250,7 @@
    "url": "https://www.alnwickgarden.com/alnwick-garden-careers/",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -264,7 +264,7 @@
    "url": "https://aucklandproject.org/support-us/jobs/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -278,7 +278,7 @@
    "url": "https://thebowesmuseum.org.uk/jobs-and-volunteering/",
    "area": "County Durham",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 3,
    "found_raw": 3,
@@ -292,7 +292,7 @@
    "url": "https://thecommonroom.org.uk/work-with-us/",
    "area": "Tyne & Wear",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "empty",
    "count": 0,
    "found_raw": 0,
@@ -306,7 +306,7 @@
    "url": "https://www.vindolanda.com/work-for-us",
    "area": "Northumberland",
    "note": "",
-   "checked_at": "2027-01-01T13:39:12+00:00",
+   "checked_at": "2027-01-02T12:13:36+00:00",
    "status": "ok",
    "count": 7,
    "found_raw": 7,
@@ -369,7 +369,7 @@
    "kind": "job",
    "first_seen": "2026-12-31",
    "found_at": "2026-12-31T13:05:33+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "About the Role",
@@ -385,7 +385,7 @@
    "kind": "job",
    "first_seen": "2026-12-31",
    "found_at": "2026-12-31T13:05:33+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Magna Assistant Archaeologist",
@@ -401,7 +401,7 @@
    "kind": "job",
    "first_seen": "2026-12-31",
    "found_at": "2026-12-31T13:05:33+00:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "also_on": [
     {
      "source": "Vindolanda Trust & Roman Army Museum",
@@ -423,7 +423,7 @@
    "kind": "job",
    "first_seen": "2026-12-31",
    "found_at": "2026-12-31T13:05:33+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Vindolanda Archaeological Assistant",
@@ -439,7 +439,7 @@
    "kind": "job",
    "first_seen": "2026-12-31",
    "found_at": "2026-12-31T13:05:33+00:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "also_on": [
     {
      "source": "Vindolanda Trust & Roman Army Museum",
@@ -461,7 +461,7 @@
    "kind": "job",
    "first_seen": "2026-12-31",
    "found_at": "2026-12-31T13:05:33+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Museum Learning Officer",
@@ -480,7 +480,7 @@
    "kind": "job",
    "first_seen": "2026-12-30",
    "found_at": "2026-12-31T13:05:33+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Cultural Engagement Officer",
@@ -499,7 +499,7 @@
    "kind": "job",
    "first_seen": "2026-12-30",
    "found_at": "2026-12-31T13:05:33+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Academy Delivery Manager",
@@ -516,7 +516,7 @@
    "kind": "job",
    "first_seen": "2026-12-30",
    "found_at": "2026-12-30T12:50:06+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Cyber Security Governance, Risk and Compliance Manager",
@@ -533,7 +533,7 @@
    "kind": "job",
    "first_seen": "2026-12-29",
    "found_at": "2026-12-29T13:30:56+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Acquisitions South Team Member: Asian and Eastern European Languages",
@@ -550,7 +550,7 @@
    "kind": "job",
    "first_seen": "2026-12-29",
    "found_at": "2026-12-29T13:30:56+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Retail & Admissions Assistant 37.5 hrs",
@@ -567,7 +567,7 @@
    "kind": "job",
    "first_seen": "2026-12-29",
    "found_at": "2026-12-29T13:30:56+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Saddleworth Museum and Gallery",
@@ -586,7 +586,7 @@
    "kind": "job",
    "first_seen": "2026-12-28",
    "found_at": "2026-12-28T14:15:30+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "York Museums Trust",
@@ -605,7 +605,7 @@
    "kind": "job",
    "first_seen": "2026-12-24",
    "found_at": "2026-12-25T12:12:22+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Events, Communications and Administration Officer",
@@ -624,7 +624,7 @@
    "kind": "job",
    "first_seen": "2026-12-24",
    "found_at": "2026-12-25T12:12:22+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Assistant Collection Manager: Care and Access",
@@ -641,7 +641,7 @@
    "kind": "job",
    "first_seen": "2026-12-24",
    "found_at": "2026-12-24T12:26:43+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Data & Insights Manager",
@@ -657,7 +657,7 @@
    "kind": "job",
    "first_seen": "2026-12-23",
    "found_at": "2026-12-23T12:18:20+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Membership Manager",
@@ -673,7 +673,7 @@
    "kind": "job",
    "first_seen": "2026-12-23",
    "found_at": "2026-12-23T12:18:20+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Works on Paper Conservator",
@@ -691,7 +691,7 @@
    "kind": "job",
    "first_seen": "2026-12-23",
    "found_at": "2026-12-23T12:18:20+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Research Fellow - Composer and Sound Design: Sonic Storytelling and Heritage (0.4 FTE)",
@@ -709,7 +709,7 @@
    "kind": "job",
    "first_seen": "2026-12-23",
    "found_at": "2026-12-23T12:18:20+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Stills Digitisation Manager",
@@ -726,7 +726,7 @@
    "kind": "job",
    "first_seen": "2026-12-23",
    "found_at": "2026-12-23T12:18:20+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Operations Site Manager",
@@ -743,7 +743,7 @@
    "kind": "job",
    "first_seen": "2026-12-23",
    "found_at": "2026-12-23T12:18:20+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Visitor Experience Assistant (Annualised: 1250 hours)",
@@ -760,7 +760,7 @@
    "kind": "job",
    "first_seen": "2026-12-23",
    "found_at": "2026-12-23T12:18:20+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Events Sales Manager",
@@ -777,7 +777,7 @@
    "kind": "job",
    "first_seen": "2026-12-23",
    "found_at": "2026-12-23T12:18:20+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Custodian and Museum Technician (Part Time, Fixed Term)",
@@ -795,7 +795,7 @@
    "kind": "job",
    "first_seen": "2026-12-22",
    "found_at": "2026-12-22T12:41:05+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Following the Tide: Southeast Asian Objects, Journeys and Museum Futures",
@@ -813,7 +813,7 @@
    "kind": "job",
    "first_seen": "2026-12-22",
    "found_at": "2026-12-22T12:41:05+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Curatorial Assistant of Global Numismatics",
@@ -831,7 +831,7 @@
    "kind": "job",
    "first_seen": "2026-12-21",
    "found_at": "2026-12-21T12:57:55+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Associate Curator (Art Collections)",
@@ -849,7 +849,7 @@
    "kind": "job",
    "first_seen": "2026-12-21",
    "found_at": "2026-12-21T12:57:55+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Image Licensing Manager",
@@ -866,7 +866,7 @@
    "kind": "job",
    "first_seen": "2026-12-21",
    "found_at": "2026-12-21T12:57:55+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Retrieval Officer Automated Storage",
@@ -883,7 +883,7 @@
    "kind": "job",
    "first_seen": "2026-12-21",
    "found_at": "2026-12-21T12:57:55+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Visitor Services Assistant (Part Time, Fixed Term)",
@@ -901,7 +901,7 @@
    "kind": "job",
    "first_seen": "2026-12-19",
    "found_at": "2026-12-19T10:45:52+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "PIZZA SUPERVISOR",
@@ -917,7 +917,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "F&B ASSISTANT",
@@ -933,7 +933,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "HISTORICAL INTERPRETER & PERFO R MER",
@@ -949,7 +949,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "HISTORICAL INTERPRETER & PERFO",
@@ -965,7 +965,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "ADMISSIONS ASSISTANT",
@@ -981,7 +981,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Administrative Assistant",
@@ -997,7 +997,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Retail Assistant",
@@ -1013,7 +1013,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Event Team Member",
@@ -1029,7 +1029,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "As an additional position to your main role,",
@@ -1045,7 +1045,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "HISTORICAL INTERPRETER AND PERFORMER",
@@ -1061,7 +1061,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Alnwick Castle Guide",
@@ -1077,7 +1077,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Film Tour Guide",
@@ -1093,7 +1093,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Language Guide",
@@ -1109,7 +1109,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Education Team Member",
@@ -1125,7 +1125,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Food & Beverage Assistant",
@@ -1141,7 +1141,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Food & Beverage Supervisor",
@@ -1157,7 +1157,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Kitchen Porter",
@@ -1173,7 +1173,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Kitchen Assistant",
@@ -1189,7 +1189,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Editorial Assistant",
@@ -1206,7 +1206,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T17:42:38+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Museum Technician",
@@ -1223,7 +1223,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T17:42:38+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Technician",
@@ -1240,7 +1240,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T17:42:38+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Curatorial Assistant of Global Numismatics",
@@ -1257,7 +1257,7 @@
    "kind": "job",
    "first_seen": "2026-12-18",
    "found_at": "2026-12-18T11:17:49+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Woodland Operative",
@@ -1275,7 +1275,7 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T17:55:15+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Research Fellow, 20th Century British Drawings",
@@ -1293,7 +1293,7 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T11:40:41+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Lecturer in Museum Studies",
@@ -1311,7 +1311,7 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T11:40:41+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Head of Visual Resources",
@@ -1328,7 +1328,7 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T17:55:15+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "TG413531017 Senior Storage Art Handling Technician",
@@ -1345,7 +1345,7 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T17:55:15+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Head of Integrated Communications",
@@ -1362,7 +1362,7 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T11:40:41+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Head of Web Experience",
@@ -1379,7 +1379,7 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T11:40:41+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Head of Brand Studio",
@@ -1396,7 +1396,7 @@
    "kind": "job",
    "first_seen": "2026-12-17",
    "found_at": "2026-12-17T11:40:41+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Senior Development Executive - Ashmolean Museum",
@@ -1414,7 +1414,7 @@
    "kind": "job",
    "first_seen": "2026-12-16",
    "found_at": "2026-12-16T01:10:03+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Bird Keeper",
@@ -1430,7 +1430,7 @@
    "kind": "job",
    "first_seen": "2026-12-16",
    "found_at": "2026-12-16T01:10:03+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Visitor Experience Assistant",
@@ -1448,7 +1448,7 @@
    "kind": "job",
    "first_seen": "2026-12-14",
    "found_at": "2026-12-14T22:37:19+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Project Curator",
@@ -1467,7 +1467,7 @@
    "kind": "job",
    "first_seen": "2026-12-14",
    "found_at": "2026-12-14T22:37:19+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Operations Manager",
@@ -1483,7 +1483,7 @@
    "kind": "job",
    "first_seen": "2026-12-14",
    "found_at": "2026-12-14T22:37:19+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Gallery Manager at Newcastle Contemporary Art",
@@ -1500,7 +1500,7 @@
    "kind": "job",
    "first_seen": "2026-12-14",
    "found_at": "2026-12-14T22:37:19+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Internal Communications Officer - West Wing Project",
@@ -1518,7 +1518,7 @@
    "kind": "job",
    "first_seen": "2026-12-10",
    "found_at": "2026-12-10T20:52:48+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Evaluation Consultant",
@@ -1537,7 +1537,7 @@
    "kind": "freelance",
    "first_seen": "2026-12-10",
    "found_at": "2026-12-10T20:52:48+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Postdoctoral Quantitative Researcher",
@@ -1555,7 +1555,7 @@
    "kind": "job",
    "first_seen": "2026-12-08",
    "found_at": "2026-12-08T16:42:22+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Engagement Manager",
@@ -1573,7 +1573,7 @@
    "kind": "job",
    "first_seen": "2026-12-07",
    "found_at": "2026-12-07T16:58:54+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Engagement Manager (Fixed-Term Contract)",
@@ -1591,7 +1591,7 @@
    "kind": "job",
    "first_seen": "2026-12-07",
    "found_at": "2026-12-07T16:58:54+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Imperial War Museum Trustees",
@@ -1610,7 +1610,7 @@
    "kind": "job",
    "first_seen": "2026-12-07",
    "found_at": "2026-12-07T16:58:54+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Studio 5",
@@ -1626,7 +1626,7 @@
    "kind": "job",
    "first_seen": "2026-12-07",
    "found_at": "2026-12-07T16:58:54+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Studio 10",
@@ -1642,7 +1642,7 @@
    "kind": "job",
    "first_seen": "2026-12-07",
    "found_at": "2026-12-07T16:58:54+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Investment Manager (North)",
@@ -1659,7 +1659,7 @@
    "kind": "job",
    "first_seen": "2026-12-07",
    "found_at": "2026-12-07T16:58:54+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Customer Experience Manager – Service Delivery & Continuity",
@@ -1677,7 +1677,7 @@
    "kind": "job",
    "first_seen": "2026-12-04",
    "found_at": "2026-12-04T20:49:25+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Learning and Family Activities Volunteers",
@@ -1696,7 +1696,7 @@
    "kind": "job",
    "first_seen": "2026-12-04",
    "found_at": "2026-12-04T20:49:25+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Audience Development Officer",
@@ -1713,7 +1713,7 @@
    "kind": "job",
    "first_seen": "2026-12-03",
    "found_at": "2026-12-03T05:00:23+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Facilities Coordinator",
@@ -1731,7 +1731,7 @@
    "kind": "job",
    "first_seen": "2026-12-01",
    "found_at": "2026-12-01T23:51:58+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Head of Finance, Governance and Resources",
@@ -1747,7 +1747,7 @@
    "kind": "job",
    "first_seen": "2026-12-01",
    "found_at": "2026-12-01T23:51:58+00:00",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "also_on": [
     {
      "source": "Arts Council ArtsJobs (North East)",
@@ -1771,7 +1771,7 @@
    "kind": "job",
    "first_seen": "2026-11-30",
    "found_at": "2026-11-30T16:54:38+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Head of Finance, Governance & Resources",
@@ -1789,7 +1789,7 @@
    "kind": "job",
    "first_seen": "2026-11-30",
    "found_at": "2026-12-01T23:51:58+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Governance and Executive Assistant to the COO",
@@ -1805,7 +1805,7 @@
    "kind": "job",
    "first_seen": "2026-11-24",
    "found_at": "2026-11-24T15:52:43+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Finance Trustee",
@@ -1824,7 +1824,7 @@
    "kind": "trustee",
    "first_seen": "2026-11-05",
    "found_at": "2026-11-06T12:57:01+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Click here for links to other museum sector jobs resources and vacancy listings",
@@ -1841,7 +1841,7 @@
    "kind": "job",
    "first_seen": "2026-10-06",
    "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Catering Assistant",
@@ -1857,7 +1857,7 @@
    "kind": "job",
    "first_seen": "2026-10-04",
    "found_at": "2026-10-04T08:40:00+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "Saddleworth Museum",
@@ -1876,7 +1876,7 @@
    "kind": "job",
    "first_seen": "2026-07-03",
    "found_at": "2026-10-06T05:29:21+00:00",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   }
  ]
 }
